@@ -1,0 +1,25 @@
+{
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "prompt-sync": "^4.2.0"
+  },
+  "name": "the-codex-assistant",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LaShaylaM35/The-Codex-Assistant.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/LaShaylaM35/The-Codex-Assistant/issues"
+  },
+  "homepage": "https://github.com/LaShaylaM35/The-Codex-Assistant#readme"
+}
